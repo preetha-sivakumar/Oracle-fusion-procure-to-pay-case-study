@@ -60,7 +60,7 @@ The current procurement process has the following challenges:
 - Functional testing and UAT scenarios
 - End-user documentation
 
-**Out of Scope**
+**Future Developments**
 - Actual Oracle Fusion environment configuration
 - Live ERP deployment
 - Production data migration
